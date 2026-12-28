@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "ROB-14450")(type "KiCad")(uri "${KIPRJMOD}/librerias/ROB-14450.kicad_sym")(options "")(descr ""))
+  (lib (name "ESP32-DEVKIT-V1")(type "KiCad")(uri "${KIPRJMOD}/librerias/ESP32-DEVKIT-V1.kicad_sym")(options "")(descr ""))
+  (lib (name "modulo_AMS1117")(type "KiCad")(uri "${KIPRJMOD}/librerias/modulo_AMS1117.kicad_sym")(options "")(descr ""))
+)

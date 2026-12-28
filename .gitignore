@@ -1,0 +1,35 @@
+# Copias de seguridad, historial local y bloqueos de KiCad
+*-backups/
+.history/
+*.lck
+_autosave-*
+\#auto_saved_files#
+*.bak
+*-bak
+
+# Cachés de KiCad y ajustes de cada usuario (ventanas, capas visibles...)
+fp-info-cache
+*.kicad_prl
+
+# Compilaciones de PlatformIO (firmware)
+.pio/
+
+# Archivos del sistema y del editor (.vscode tiene una configuración local de ROS 2 y una caché de más de 1 GB)
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Las fuentes LaTeX son privadas: solo se publican los PDF compilados
+*.tex
+
+# Archivos de compilación de LaTeX
+*.aux
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.synctex(busy)
+*.toc
+*.bbl
+*.blg

@@ -1,0 +1,6 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "modulo_TB6612FNG")(type "KiCad")(uri "${KIPRJMOD}/librerias/modulo_TB6612FNG.pretty")(options "")(descr ""))
+  (lib (name "ESP32-DEVKIT-V1")(type "KiCad")(uri "${KIPRJMOD}/librerias/ESP32-DEVKIT-V1.pretty")(options "")(descr ""))
+  (lib (name "modulo_AMS1117")(type "KiCad")(uri "${KIPRJMOD}/librerias/modulo_AMS1117.pretty")(options "")(descr ""))
+)
